@@ -6,8 +6,22 @@ import org.springframework.stereotype.Component;
 @Component
 public class Ocean1 {
 
+
+    //Связывание через поле
     @Autowired
     private Island2 island;
+
+//    //Связывание через конструктор
+//    public Ocean1(Island2 island) {
+//        this.island = island;
+//    }
+//    //Связывание через сеттер
+//    public void setIsland(Island2 island) {
+//        this.island = island;
+//    }
+
+
+
 
     @Override
     public String toString() {

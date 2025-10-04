@@ -6,13 +6,13 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class KoscheiTheDeathless {
-
+    //Связывание через поле
     private Ocean1 ocean;
 
     public String getRulesByDeth() {
         return "На свете есть океан , " + ocean.toString();
     }
-
+    //Связывание через сеттер
     @Autowired
     public void setOcean(Ocean1 ocean) {
         this.ocean = ocean;
